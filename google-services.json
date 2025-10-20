@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "803825633475",
+    "project_id": "consciousbet",
+    "storage_bucket": "consciousbet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:803825633475:android:bb93a7ba15d10ce432ba76",
+        "android_client_info": {
+          "package_name": "com.fiap.consciousbet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBguQn8GTeuZRhaIICYZhuYxUvt9Mp-Ops"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
